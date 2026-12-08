@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黃仁勳風波復盤</title>
+<meta name="claude:search" content="A Traditional Chinese editorial essay in an audited-memoir voice that checks an online comment about the Nvidia CEO scandal against the reported record. It has a dated timeline from late October to mid-December 2026, sections on what the attorney general actually said, the company's real problems, and why the personal affair is a security question. Blue and gold editorial styling with a table of contents and floating navigation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@700;900&family=Noto+Sans+TC:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 老熊復盤體 — calm, audited, memory-as-data; the comment is the hypothesis, the record is the test
+   IDEA: a lab notebook checking a claim — hypothesis, timeline, test, verdict, open items
+   PICTURE: an 11-day round-trip timeline ribbon, gold markers on blue
+   COLOUR and TYPE: soft blue / deep navy grounds, gold accent; Noto Serif TC titles, Noto Sans TC bold body
+   LAYOUT: single wide column ~1100px, TOC up top, sections with ↑回目錄, floating nav bottom-right */
+:root{color-scheme:light dark;
+--bg:light-dark(#e6eef9,#0e1d3a);--card:light-dark(#f6f9fe,#16294d);--ink:light-dark(#12223f,#eef2f9);
+--soft:light-dark(#3a4d6e,#c3cfe4);--gold:light-dark(#9a7410,#e2bd4f);--goldbg:light-dark(#f4e5b0,#3b3416);--line:light-dark(#b9c9e2,#2c4372)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:600 27px/1.75 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
+.wrap{max-width:1100px;margin:0 auto;padding:clamp(24px,4vw,56px) max(4vw,16px) 140px}
+h1,h2,h3{font-family:"Noto Serif TC","Songti TC",serif;font-weight:900;line-height:1.2;text-wrap:balance;margin:0}
+h2{font-size:clamp(32px,4.4vw,44px);margin:0 0 .7em;padding-top:.4em;border-top:3px solid var(--gold)}
+strong{font-weight:800;color:var(--gold)}
+p{margin:0 0 1em}
+a{color:var(--gold)}
+.back{display:inline-block;margin-top:.4em;font-size:22px;text-decoration:none;font-weight:700}
+section{margin-top:clamp(48px,6vw,80px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media(max-width:600px){body{font-size:21px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<style>
+.mast{border-bottom:2px solid var(--line);padding-bottom:28px}
+.kick{font-size:22px;color:var(--gold);font-weight:800;margin-bottom:12px}
+.mast h1{font-size:clamp(40px,6.4vw,72px)}
+.deck{font-size:clamp(23px,2.6vw,30px);color:var(--soft);margin:22px 0 14px;font-weight:700}
+.by{font-size:21px;color:var(--soft)}
+</style>
+<header class="mast" id="top">
+  <div class="kick">老熊隨筆 · 群組觀察 · 復盤體</div>
+  <h1>他們發什麼癲？<br>先把帳本翻開再說</h1>
+  <p class="deck">一則網友留言說「司法部長都說黃仁勳沒犯法了，該挖的是那群發了狂的人」。把這句話當成假設，拿公開紀錄逐條驗證。</p>
+  <div class="by">老熊 · 2026 年 12 月 8 日</div>
+</header>
+
+<style>
+.toc{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:26px 30px;margin-top:36px}
+.toc b{display:block;font-family:"Noto Serif TC",serif;font-size:30px;margin-bottom:10px}
+.toc ol{margin:0;padding-left:1.4em}
+.toc li{margin:.25em 0}
+.toc a{text-decoration:none;color:var(--ink)}
+.toc a:hover{color:var(--gold)}
+</style>
+<nav class="toc" id="toc" aria-label="目錄">
+  <b>目錄</b>
+  <ol>
+    <li><a href="#s1">假設：一則留言</a></li>
+    <li><a href="#s2">時間線：十一天來回</a></li>
+    <li><a href="#s3">驗證一：司法部長到底說了什麼</a></li>
+    <li><a href="#s4">驗證二：輝達真正的困境</a></li>
+    <li><a href="#s5">驗證三：褲襠為何不只是八卦</a></li>
+    <li><a href="#s6">「發什麼癲」該怎麼問</a></li>
+    <li><a href="#s7">結論與待驗證清單</a></li>
+    <li><a href="#s8">資料來源</a></li>
+  </ol>
+</nav>
+
+<style>
+.quote{background:var(--goldbg);border-radius:14px;padding:28px 32px;font-size:clamp(24px,2.8vw,32px);font-weight:700;line-height:1.7;position:relative}
+.quote::before{content:"「";font-family:"Noto Serif TC",serif;font-size:90px;color:var(--gold);position:absolute;left:10px;top:-34px;line-height:1}
+.cap{font-size:20px;color:var(--soft);margin-top:10px}
+</style>
+<section id="s1">
+  <h2>一、假設：一則留言</h2>
+  <div class="quote">司法部長都已經說了黃仁勳沒犯法。所以，現在最值得挖的，不是黃仁勳的褲襠和相關事宜，反而應該可以好好挖掘研究那一群發了狂的心態、目的和手段。簡單說，他們發什麼顛？想獲得什麼？</div>
+  <p class="cap">網友留言，原文照錄（簡轉繁）。</p>
+  <p>這句話裡藏著三個可以驗證的命題：</p>
+  <p><strong>其一</strong>，司法部長已認定黃仁勳沒犯法；<strong>其二</strong>，剩下的只是褲襠八卦；<strong>其三</strong>，真正的問題在追打他的那群人。老熊的習慣是：記憶要對帳，說法也要對帳。下面逐條來。</p>
+  <a class="back" href="#toc">↑ 回目錄</a>
+</section>
+
+<style>
+.tl{position:relative;margin:10px 0 0;padding-left:34px}
+.tl::before{content:"";position:absolute;left:11px;top:8px;bottom:8px;width:4px;background:var(--line);border-radius:2px}
+.ev{position:relative;background:var(--card);border:2px solid var(--line);border-radius:12px;padding:16px 22px;margin-bottom:16px}
+.ev::before{content:"";position:absolute;left:-31px;top:24px;width:18px;height:18px;border-radius:50%;background:var(--bg);border:4px solid var(--soft)}
+.ev.key{border-color:var(--gold)}.ev.key::before{background:var(--gold);border-color:var(--gold)}
+.ev.next{border-style:dashed}
+.d{display:block;font-weight:800;color:var(--gold);font-size:23px;white-space:nowrap}
+.span{display:inline-block;background:var(--goldbg);color:var(--ink);font-weight:800;padding:4px 16px;border-radius:999px;margin:0 0 18px;font-size:22px}
+</style>
+<section id="s2">
+  <h2>二、時間線：十一天來回</h2>
+  <span class="span">11/12 辭職 → 11/23 復職：前後 11 天</span>
+  <div class="tl">
+    <div class="ev"><span class="d">10 月 29 日</span>《紐約時報》報導黃仁勳與新加坡 Megaspeed 前高管 Alice Huang（黃樂）關係密切；美方官員懷疑她替中國情報單位工作，北京否認。</div>
+    <div class="ev"><span class="d">11 月 8 日</span>黃仁勳在給員工的信中承認婚外情。董事會同日起展開內部調查，範圍包括可能違反出口管制。</div>
+    <div class="ev key"><span class="d">11 月 12 日</span>黃仁勳辭去總裁、執行長及董事；財務長 Colette Kress 代理執行長。</div>
+    <div class="ev key"><span class="d">11 月 23 日</span>在川普推動下，董事會讓黃仁勳復職。川普稱司法部「調查得相當好」，黃已被「洗清」。</div>
+    <div class="ev"><span class="d">11 月 25 日</span>副總統范斯說法相反：司法部長 Blanche 向他保證，黃仁勳根本沒被調查過。</div>
+    <div class="ev"><span class="d">12 月 3 日</span>參院銀行委員會聽證，黃仁勳作證三小時以上，兩黨參議員都追問。</div>
+    <div class="ev"><span class="d">12 月 4 日</span>眾院公布 253 頁訪談紀錄；輝達因內部調查延遲季報；股價收跌 7.8%，盤後再跌 3.7%。</div>
+    <div class="ev"><span class="d">12 月 6 日</span>Blanche 上 ABC：司法部目前沒有黃或輝達犯罪的證據，但不排除日後出現新資訊。</div>
+    <div class="ev next"><span class="d">12 月 9 日（待觀察）</span>輝達季報 10-Q 展延期限到期。</div>
+    <div class="ev next"><span class="d">12 月 10 日（待觀察）</span>眾院情報委員會閉門聽證。</div>
+  </div>
+  <a class="back" href="#toc">↑ 回目錄</a>
+</section>
+
+<style>
+.verdict{display:inline-block;font-weight:800;font-size:22px;padding:4px 16px;border-radius:8px;background:var(--goldbg);margin-bottom:16px}
+.box{background:var(--card);border-left:6px solid var(--gold);border-radius:0 12px 12px 0;padding:20px 26px;margin:0 0 1.2em}
+</style>
+<section id="s3">
+  <h2>三、驗證一：司法部長到底說了什麼</h2>
+  <span class="verdict">判定：說過頭了</span>
+  <p>「沒犯法」和「目前沒有證據」是兩回事。Blanche 12 月 6 日的原話是司法部<strong>沒有證據</strong>顯示黃或輝達犯罪；被追問川普「已洗清」的說法時，他留了一手：</p>
+  <div class="box">“That doesn’t mean that we won’t learn information tomorrow or next week.”<br><span class="cap">——這不代表我們明天或下週不會得到新資訊。</span></div>
+  <p>更關鍵的是調查的範圍。路透報導，司法部在黃復職前<strong>並未正式調查黃本人</strong>；Blanche 的判斷，是根據對輝達客戶美超微和 Megaspeed 的調查結果推出來的。范斯說得更直接：黃根本沒被調查過。</p>
+  <p>換句話說，「查過，證明清白」並不成立。比較準確的說法是：<strong>沒查他本人，目前也沒抓到東西。</strong></p>
+  <a class="back" href="#toc">↑ 回目錄</a>
+</section>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.c{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:22px 24px}
+.c h3{font-size:30px;margin-bottom:10px;color:var(--gold)}
+.c p{margin:0;font-size:24px}
+.big{font-family:"Noto Serif TC",serif;font-weight:900;font-size:clamp(40px,5vw,56px);color:var(--ink);line-height:1.1;display:block;margin:4px 0 8px}
+@media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="s4">
+  <h2>四、驗證二：輝達真正的困境</h2>
+  <span class="verdict">判定：問題不在褲襠，也不只在「那群人」</span>
+  <p>把八卦拿掉，桌上還有四本帳：</p>
+  <div class="grid">
+    <div class="c"><h3>內部調查與季報</h3><span class="big">12/9</span><p>董事會自 11 月 8 日起調查，範圍包括出口管制。季報因此延遲，10-Q 展延期限在 12 月 9 日。這是公司自己的調查，不是外人起鬨。</p></div>
+    <div class="c"><h3>Megaspeed 這個客戶</h3><span class="big">$133 億</span><p>路透報導，Megaspeed 紀錄中的輝達硬體交易達 133 億美元。輝達已把它列入禁售名單。問題是：之前賣的時候知不知道？</p></div>
+    <div class="c"><h3>兩黨國會壓力</h3><span class="big">138 次</span><p>訪談紀錄中，黃說「我不記得」138 次。眾院中國特別委員會主席 Moolenaar 是共和黨人，他說黃在國安問題上「失去很多信譽」。</p></div>
+    <div class="c"><h3>市場的反應</h3><span class="big">−7.8%</span><p>12 月 4 日收盤跌 7.8%，盤後再跌 3.7%。華爾街本就擔心 AI 熱潮，這場風波又加上治理與接班的疑問。</p></div>
+  </div>
+  <p style="margin-top:1.2em">Moolenaar 的結論很直白：輝達要嘛不了解自己的客戶，要嘛裝作沒看見。這是<strong>「了解你的客戶」</strong>的合規問題，不管黃本人有沒有犯法，它都在。</p>
+  <a class="back" href="#toc">↑ 回目錄</a>
+</section>
+
+<section id="s5">
+  <h2>五、驗證三：褲襠為何不只是八卦</h2>
+  <span class="verdict">判定：褲襠正是國安問題的入口</span>
+  <p>一般高管的婚外情，是家務事加公關危機。但這一段的對象有三重身分：</p>
+  <p><strong>第一</strong>，美方官員懷疑她與中國情報單位有關；<strong>第二</strong>，她是大客戶 Megaspeed 的前高管，而這個客戶正被懷疑把晶片轉運到中國；<strong>第三</strong>，這段關係沒有揭露。</p>
+  <p>於是它同時牽涉<strong>利益衝突、資訊揭露、資訊安全</strong>三件事。黃自己作證說，他去中國通常帶著私人手機和筆電，並以為它們是安全的。對一家掌握全球最敏感 AI 晶片技術的公司，這句話本身就是問題。</p>
+  <p>公平地說，黃在參院否認曾分享任何敏感資訊，也不認為她涉及間諜活動；他並承認部分輝達晶片可能被走私進中國，但說公司從未<em>明知</em>而賣給可疑客戶。這些說法目前無從證實，也無從推翻，正是後續聽證要問的。</p>
+  <a class="back" href="#toc">↑ 回目錄</a>
+</section>
+
+<section id="s6">
+  <h2>六、「發什麼癲」該怎麼問</h2>
+  <p>留言的第三個命題，其實是個好問題，只是放錯了位置。</p>
+  <p>追打黃仁勳的人當然各有動機。出口管制的鷹派與黃長期立場相左；政治人物需要舞台；網上也有病毒式貼文點名某 AI 公司創辦人在背後操盤，所據不過是所謂「開源情報」，沒有任何證據。這些都值得研究。</p>
+  <p>但動機研究<strong>不能代替</strong>實質問題。就算每個質問者都別有用心，Megaspeed 那 133 億美元的帳、延遲的季報、138 次「不記得」，也不會因此消失。何況這次的壓力是兩黨都有，連川普自己的司法部長都說不排除日後出現新資訊。</p>
+  <p>邏輯上，這叫<strong>人身攻擊謬誤的變形</strong>：不回答問題，改問提問的人想幹嘛。</p>
+  <a class="back" href="#toc">↑ 回目錄</a>
+</section>
+
+<style>
+.chk{list-style:none;padding:0;margin:0}
+.chk li{background:var(--card);border:2px solid var(--line);border-radius:12px;padding:14px 20px 14px 58px;margin-bottom:12px;position:relative}
+.chk li::before{content:"□";position:absolute;left:20px;top:12px;color:var(--gold);font-weight:900}
+</style>
+<section id="s7">
+  <h2>七、結論與待驗證清單</h2>
+  <p>這則留言<strong>大致沒抓到重點</strong>：前提說過頭，又把真問題當成八卦，再把注意力轉向提問的人。輝達接下來怎麼走，取決於出口管制、了解客戶與公司治理這三件事，而不是誰在發癲。</p>
+  <p>依復盤體慣例，列出接下來可以對帳的節點：</p>
+  <ul class="chk">
+    <li>12 月 9 日：輝達能否如期提交 10-Q？內部調查有無結論？</li>
+    <li>12 月 10 日：眾院情報委員會閉門聽證後，議員口風有無變化？</li>
+    <li>司法部對美超微、Megaspeed 等中間商的案子，會不會牽出輝達內部的人？</li>
+    <li>商務部是否就輝達的出口管制機制提出要求？</li>
+  </ul>
+  <p style="margin-top:1em">等這幾個節點過了，再回頭看這篇，對一次帳。</p>
+  <a class="back" href="#toc">↑ 回目錄</a>
+</section>
+
+<style>
+.src{font-size:21px;line-height:1.6;padding-left:1.3em}
+.src li{margin-bottom:.5em}
+</style>
+<section id="s8">
+  <h2>八、資料來源</h2>
+  <ol class="src">
+    <li><a href="https://fortune.com/2026/12/06/attorney-general-todd-blanche-nvidia-jensen-huang-china-spy-scandal-charges-criminal-evidence/">Fortune：Blanche 談輝達與黃仁勳（2026/12/6）</a></li>
+    <li><a href="https://thenextweb.com/news/blanche-nvidia-huang-no-evidence-crime-abc-this-week">The Next Web：Blanche 稱司法部無黃仁勳犯罪證據</a></li>
+    <li><a href="https://stockanalysis.com/news/blanche-no-evidence-huang-nvidia-crimes/">Stock Analysis：Blanche 談話、聽證與 10-Q 期限</a></li>
+    <li><a href="https://www.nownews.com/news/6895601">NOWnews：川普與范斯說法對立</a></li>
+    <li><a href="https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee">Tech Policy Press：參院銀行委員會作證逐字稿</a></li>
+    <li><a href="https://www.implicator.ai/nvidia-huang-naive-china-national-security/">Implicator：253 頁訪談紀錄解讀</a></li>
+    <li><a href="https://thecuberesearch.com/?p=325208">theCUBE Research：事件時間線</a></li>
+    <li><a href="https://cryptonews.net/news/legal/33845710/">Crypto Briefing：黃仁勳參院作證摘要</a></li>
+  </ol>
+  <a class="back" href="#toc">↑ 回目錄</a>
+</section>
+
+</div>
+
+<style>
+.fnav{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:10px;z-index:9}
+.fnav a{display:block;text-align:center;min-width:120px;padding:12px 18px;border-radius:999px;background:var(--gold);color:light-dark(#fff,#0e1d3a);font-weight:800;font-size:20px;text-decoration:none;box-shadow:0 6px 18px rgba(14,29,58,.3)}
+.fnav a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+</style>
+<nav class="fnav" aria-label="快速導覽">
+  <a href="#toc">回目錄</a>
+  <a href="https://changhsiung-chemometrician.github.io/Lao_Xiong/">回首頁</a>
+</nav>
+</body>
+</html>
